@@ -16,7 +16,7 @@ If you would like to start coding immediately, click the link below.
 
 For RaccoonBot users: [**RaccoonBot User Guide Wiki**](https://github.com/RobomationLAB/RaccoonBot_Guide_EN/wiki)<br>
 
-If you are using RobomationLAB for coding, please also refer to the [**RobomationLAB User Guide WiKi**](https://github.com/RobomationLAB/User_Guide/wiki).
+If you are using RobomationLAB for coding, please also refer to the [**RobomationLAB User Guide**](https://docs.robomationlab.com).
 
 <br><br>
 
