@@ -12,7 +12,7 @@ RaccoonBot supports **Teaching & Playback (Unplugged Coding)**, allowing users t
 By using **RobomationLAB**, users can perform coding more intuitively through block-based programming.
 
 If you would like to start coding immediately, click the link below.  
-🧩 [**RobomationLAB**](https://robomationlab.com/)
+🧩 [**RobomationLAB**](https://blockcomposer.robomationlab.com/)
 
 For RaccoonBot users: [**RaccoonBot User Guide Wiki**](https://github.com/RobomationLAB/RaccoonBot_Guide_EN/wiki)<br>
 
